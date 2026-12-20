@@ -1,4 +1,8 @@
-**Hey, My name is Thejas Sreenivasu...........**
+**Hi, I'm Thejas Sreenivasu 👋**
+
+AI & Full-Stack Developer | MCA Graduate | Open-Source Contributor
+
+I build practical AI-powered products, privacy-aware applications, and full-stack systems. I’m actively contributing to open-source projects and improving software quality through thoughtful engineering.
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
 
@@ -14,7 +18,7 @@
 </p>
 
 
-I’m an **MCA student** and an **AI-focused Full-Stack Developer** passionate about building intelligent, human-centric systems.  
+I’m an **MCA graduate** and an **AI-focused Full-Stack Developer** passionate about building intelligent, human-centric systems.  
 I work across **web development, AI, data analytics, and privacy-aware applications**.
 
 🌐 **Portfolio:** https://thejassreenivasuaiportfolio.vercel.app  
@@ -26,6 +30,22 @@ I work across **web development, AI, data analytics, and privacy-aware applicati
   <img alt="Let's Code" src="https://media.giphy.com/media/HscDLzkO8EOTmgkhQP/giphy.gif" width="26%">
 &nbsp; &nbsp; &nbsp; &nbsp;
 </p>
+
+---
+
+## 🏆 GitHub Achievement Journey
+
+I’m working toward GitHub’s official profile achievements through genuine collaboration and open-source contributions. These are earned by GitHub automatically; this section is a progress focus, not a claim that the achievements have already been awarded.
+
+- **Pull Shark:** Contribute useful pull requests and get them merged.
+- **Quickdraw:** Participate in issues and respond promptly when appropriate.
+- **Pair Extraordinaire:** Collaborate on code with contributors and co-author merged work.
+- **Galaxy Brain:** Share helpful answers in eligible repository Discussions.
+- **YOLO:** Learn the pull-request workflow and merge an eligible self-authored PR when appropriate.
+- **Starstruck:** Grow a genuinely useful project through community adoption.
+- **Public Sponsor:** Optional; requires sponsoring an eligible open-source developer through GitHub Sponsors.
+
+> Gold tiers require substantial verified milestones. I’ll prioritize meaningful contributions over artificial activity.
 
 ---
 
