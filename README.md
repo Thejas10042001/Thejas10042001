@@ -5,7 +5,6 @@
   <p>
     <a href="https://thejassreenivasuaiportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://github.com/Thejas10042001?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-164e63?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-    <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
   <img src="https://komarev.com/ghpvc/?username=Thejas10042001&style=flat-square&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
@@ -128,7 +127,6 @@ I contribute to existing projects by implementing focused improvements, adding r
 <p align="center">
   <a href="https://thejassreenivasuaiportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Thejas10042001"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <div align="center">
