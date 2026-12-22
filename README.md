@@ -234,3 +234,19 @@ AI-driven problem solver focused on understanding human behavior through data, v
 </div>
 
 I build not just applications — but **decision-support systems that think, adapt, and respect privacy**.
+
+---
+
+## 🌍 Open-Source Contributions
+
+I contribute to open-source projects through feature improvements, testing, documentation, and bug fixes.
+
+### Merged Pull Requests
+- [proxy-workbench #83](https://github.com/DavidVoitenko/proxy-workbench/pull/83) — Added integration README validation tests and updated the allowed-missing directory list. **Merged.**
+- [intent-memory #10](https://github.com/leongaooo/intent-memory/pull/10) — Added an AI product development intern scenario preset. **Merged.**
+- [swarm-search #7](https://github.com/Rifsan/swarm-search/pull/7) — Added Spanish, French, and German intent detection. **Merged.**
+
+### In Review
+- [intent-memory #13](https://github.com/leongaooo/intent-memory/pull/13) — Data analyst preset with ingest and shipment exceptions. **Open; changes requested.**
+- [intent-memory #14](https://github.com/leongaooo/intent-memory/pull/14) — Sales preset renewal-discount and partner-exception wording update. **Open; awaiting maintainer review.**
+
