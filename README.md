@@ -239,14 +239,39 @@ I build not just applications — but **decision-support systems that think, ada
 
 ## 🌍 Open-Source Contributions
 
-I contribute to open-source projects through feature improvements, testing, documentation, and bug fixes.
+I contribute to open-source projects through feature development, bug fixes, testing, accessibility, documentation, localization, and developer-experience improvements.
 
 ### Merged Pull Requests
-- [proxy-workbench #83](https://github.com/DavidVoitenko/proxy-workbench/pull/83) — Added integration README validation tests and updated the allowed-missing directory list. **Merged.**
-- [intent-memory #10](https://github.com/leongaooo/intent-memory/pull/10) — Added an AI product development intern scenario preset. **Merged.**
-- [swarm-search #7](https://github.com/Rifsan/swarm-search/pull/7) — Added Spanish, French, and German intent detection. **Merged.**
 
-### In Review
-- [intent-memory #13](https://github.com/leongaooo/intent-memory/pull/13) — Data analyst preset with ingest and shipment exceptions. **Open; changes requested.**
-- [intent-memory #14](https://github.com/leongaooo/intent-memory/pull/14) — Sales preset renewal-discount and partner-exception wording update. **Open; awaiting maintainer review.**
+#### Community projects
+- [proxy-workbench #83](https://github.com/DavidVoitenko/proxy-workbench/pull/83) — Added integration README validation tests and updated the `ALLOWED_MISSING` list.
+- [proxy-workbench #108](https://github.com/DavidVoitenko/proxy-workbench/pull/108) — Added a Ukrainian CONTRIBUTING guide and cross-language documentation links.
+- [proxy-workbench #178](https://github.com/DavidVoitenko/proxy-workbench/pull/178) — Added direct links to startup troubleshooting sections in the Doctor guide.
+- [proxy-workbench #182](https://github.com/DavidVoitenko/proxy-workbench/pull/182) — Documented private-check defaults and execution-history settings for the n8n integration.
+- [intent-memory #10](https://github.com/leongaooo/intent-memory/pull/10) — Added an AI product development intern scenario preset.
+- [swarm-search #7](https://github.com/Rifsan/swarm-search/pull/7) — Added Spanish, French, and German intent detection with regression coverage.
 
+#### My repositories and projects
+- [Mood2Food #1](https://github.com/Thejas10042001/mood2food/pull/1) — Documented setup requirements, prototype limitations, and privacy/safety considerations.
+- [NeuroLens Meeting Guardian #1](https://github.com/Thejas10042001/NeuroLens-Meeting-Guardian/pull/1) — Documented the application architecture, current behavior, and prototype limitations.
+- [NeuroLens Meeting Guardian #3](https://github.com/Thejas10042001/NeuroLens-Meeting-Guardian/pull/3) — Added a reproducible Vite frontend setup.
+- [NeuroLens Meeting Guardian #4](https://github.com/Thejas10042001/NeuroLens-Meeting-Guardian/pull/4) — Added automated Node.js and frontend checks.
+- [NeuroLens Meeting Guardian #5](https://github.com/Thejas10042001/NeuroLens-Meeting-Guardian/pull/5) — Fixed strict TypeScript issues and stabilized tests.
+- [skills #1](https://github.com/Thejas10042001/skills/pull/1) — Fixed concurrent LibreOffice socket-shim compilation.
+- [DevNight Guardian #5](https://github.com/Thejas10042001/DevNight-Guardian/pull/5) — Added a SonarQube Cloud quality-gate workflow and supporting project validation workflow.
+- [DevNight Guardian #6](https://github.com/Thejas10042001/DevNight-Guardian/pull/6) — Fixed malformed repository-validator formatting.
+
+### Open Pull Requests / Under Review
+
+- [proxy-workbench #190](https://github.com/DavidVoitenko/proxy-workbench/pull/190) — Linked the live group-ports Prometheus example from the gateway statistics guide.
+- [intent-memory #13](https://github.com/leongaooo/intent-memory/pull/13) — Added a data analyst preset with ingest and shipment exceptions.
+- [intent-memory #14](https://github.com/leongaooo/intent-memory/pull/14) — Clarified Sales preset renewal-discount and partner-exception wording.
+- [swarm-search #6](https://github.com/Rifsan/swarm-search/pull/6) — Added keyboard navigation and shortcut support to the Quick Command Palette.
+- [swarm-search #10](https://github.com/Rifsan/swarm-search/pull/10) — Added apostrophe normalization for French query matching while preserving the original query.
+- [NeuroLens Meeting Guardian #2](https://github.com/Thejas10042001/NeuroLens-Meeting-Guardian/pull/2) — Added persistent participant tracking when users join a room.
+- [AppFlowy #9196](https://github.com/AppFlowy-IO/AppFlowy/pull/9196) — Fixed image overflow inside simple table cells.
+- [Claude Plugins Official #7400](https://github.com/anthropics/claude-plugins-official/pull/7400) — Clarified untrusted-source handling in the transform plugin documentation.
+- [OpenHands Software Agent SDK #7674](https://github.com/OpenHands/software-agent-sdk/pull/7674) — Proposed exposing title options in `RemoteConversation`.
+- [Layer5 Sistent #1943](https://github.com/layer5io/sistent/pull/1943) — Added helper text support to the form component.
+
+*PR status reflects the repository state when this profile section was last updated. Open PRs are proposals and are not represented as merged contributions.*
