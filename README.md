@@ -1,6 +1,6 @@
 **Hi, I'm Thejas Sreenivasu 👋**
 
-AI & Full-Stack Developer | MCA Graduate | Open-Source Contributor
+AI & Full-Stack Developer | BCA Graduate | Open-Source Contributor
 
 I build practical AI-powered products, privacy-aware applications, and full-stack systems. I’m actively contributing to open-source projects and improving software quality through thoughtful engineering.
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
@@ -9,7 +9,7 @@ I build practical AI-powered products, privacy-aware applications, and full-stac
 ## <center><img alt="Code Awesome Shit" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" width="45%"></center> 
 
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E86C1&center=true&vCenter=true&width=900&lines=AI+%26+Full-Stack+Developer+%40+MCA+🎓;Cognitive+AI+%7C+Web+Systems+%7C+Data+Analytics+🧠;JavaScript+%7C+Python+%7C+React+%7C+TensorFlow+🤖;Building+Privacy-First+Intelligent+Systems+🔐;Turning+Human+Behavior+into+Software+✨)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E86C1&center=true&vCenter=true&width=900&lines=AI+%26+Full-Stack+Developer+%40+BCA+🎓;Cognitive+AI+%7C+Web+Systems+%7C+Data+Analytics+🧠;JavaScript+%7C+Python+%7C+React+%7C+TensorFlow+🤖;Building+Privacy-First+Intelligent+Systems+🔐;Turning+Human+Behavior+into+Software+✨)
 
 <p align="left"> 
   <img src="https://komarev.com/ghpvc/?username=Thejas10042001&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Thejas10042001"/> 
@@ -18,7 +18,7 @@ I build practical AI-powered products, privacy-aware applications, and full-stac
 </p>
 
 
-I’m an **MCA graduate** and an **AI-focused Full-Stack Developer** passionate about building intelligent, human-centric systems.  
+I’m a **BCA graduate** and an **AI-focused Full-Stack Developer** passionate about building intelligent, human-centric systems.  
 I work across **web development, AI, data analytics, and privacy-aware applications**.
 
 🌐 **Portfolio:** https://thejassreenivasuaiportfolio.vercel.app  
